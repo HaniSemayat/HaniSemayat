@@ -1,104 +1,189 @@
 # Hi there 👋, I'm Hani T.
-🎓 **Software Engineering Student | Aspiring Backend Developer** 🇪🇹
-💻 **Python • Java • JavaScript • Backend Development**
-🌱 Learning, building, and improving one project at a time.
+
+🎓 **Software Engineering Student at Addis Ababa University** 🇪🇹  
+💻 **Junior Software Developer | Backend Development Enthusiast**  
+🚀 **C# • .NET • ASP.NET Core • Python • JavaScript • React • Next.js**
+
+Building practical applications, exploring software engineering, and growing one project at a time.
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineering student at Addis Ababa University**, currently strengthening my practical development skills through the **IBT College Canada CodeOps Advanced Digital Skills Training Program**.
+I'm a Software Engineering student at **Addis Ababa University**, currently developing my practical engineering skills through the **IBT College Canada – CodeOps Advanced Digital Skills Training Program**.
 
-I'm interested in **software development, backend engineering, and building practical applications**. I enjoy learning how things work under the hood and turning what I learn into working projects.
+My journey has taken me from Python fundamentals and frontend development to building full-stack applications and backend APIs.
 
-I'm currently developing my skills in **Python, JavaScript, Java, databases, object-oriented programming, Git/GitHub, and web development**, with a growing focus on **backend development and APIs**.
+I've completed frontend development training covering HTML, CSS, JavaScript, React, and Next.js. I'm currently focused on **backend engineering with C# and ASP.NET Core**, learning how to design APIs, implement authentication, manage data, and build reliable applications.
 
-I'm still learning and building my experience, but I believe consistent practice and real projects are the best way to become a better developer.
+I also have practical exposure to software testing and QA through internship assignments, giving me an appreciation for both building software and ensuring its quality.
 
-## 🛠️ Tech Stack
+I enjoy understanding how things work under the hood, solving problems, and turning ideas into working software.
 
-### 💻 Languages
+### 🎯 Current Focus
 
-[![Languages](https://skillicons.dev/icons?i=python,java,js,html,css)](https://skillicons.dev)
-
-### 🌐 Web Development
-
-[![Web Development](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
-
-### 🗄️ Databases
-
-[![Databases](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
-
-### 🧰 Tools
-
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode)](https://skillicons.dev)
-
-### 🌱 Currently Learning
-
-[![Currently Learning](https://skillicons.dev/icons?i=nodejs,express,react)](https://skillicons.dev)
-
-- 🟢 Node.js & Express
-- ⚛️ React
-- 🌐 REST APIs
-- 🧪 Software Testing & QA
-- 🏗️ Backend Development
-
-### 🔭 Coming Next
-
-[![Coming Next](https://skillicons.dev/icons?i=nextjs,ts,postgres,docker)](https://skillicons.dev)
-
-- ▲ Next.js
-- 🔷 TypeScript
-- 🐘 PostgreSQL
-- 🐳 Docker
+- Building backend applications with C# and ASP.NET Core.
+- Designing and developing RESTful APIs.
+- Authentication and authorization with JWT.
+- Real-time communication using SignalR.
+- Database design and integration.
+- Improving software engineering, testing, and problem-solving skills.
 
 ---
 
-## 🚀 Projects
+## 🛠️ Tech Stack
 
-I'm continuously building small projects as I learn and strengthen my development skills.
+### 💻 Programming Languages
 
-Some of the projects you'll find here include:
+[![Languages](https://skillicons.dev/icons?i=python,cs,java,js,html,css)](https://skillicons.dev)
 
-* 🍽️ **Addis Eats** — React-based Ethiopian food ordering application
-* 💱 **Birr Watch** — Currency conversion and watchlist application
-* 🧮 **Simple Calculator** — Python console-based calculator
-* 🏦 **Addis Bank Account System** — Python OOP project
-* 💊 **Pharmacy Inventory Tracker** — Python project using dictionaries and file handling
+### ⚙️ Backend Development
 
-More projects coming as I continue learning and building.
+[![Backend](https://skillicons.dev/icons?i=dotnet)](https://skillicons.dev)
+
+- C# and .NET
+- ASP.NET Core Web API
+- RESTful API Development
+- JWT Authentication & Authorization
+- SignalR
+- Object-Oriented Programming
+
+### 🌐 Frontend Development
+
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css,js)](https://skillicons.dev)
+
+- React
+- Next.js
+- JavaScript
+- HTML5 & CSS3
+- Responsive Web Development
+
+### 🗄️ Databases
+
+[![Databases](https://skillicons.dev/icons?i=postgres,mysql,supabase)](https://skillicons.dev)
+
+- PostgreSQL
+- MySQL
+- Supabase
+- Database Design & Integration
+
+### 🧰 Tools & Technologies
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)](https://skillicons.dev)
+
+- Git & GitHub
+- Visual Studio
+- Visual Studio Code
+- Swagger / OpenAPI
+- Postman
+
+### 🌱 Currently Exploring
+
+- Advanced ASP.NET Core Development
+- Backend Architecture & Design
+- Database Management
+- Software Testing & Quality Assurance
+- Docker and Application Deployment
+
+---
+
+## 🚀 Featured Projects
+
+Here are some projects I've worked on while learning, experimenting, and developing my software engineering skills.
+
+### 🍽️ Addis Eats
+
+A full-stack Ethiopian food ordering application built through my IBT CodeOps training.
+
+- Next.js frontend
+- ASP.NET Core backend development
+- REST APIs
+- Authentication and authorization
+- Real-time order updates using SignalR
+
+### 🏥 ClinicBook API
+
+A clinic appointment booking backend built with ASP.NET Core.
+
+- Role-based access for patients, doctors, and administrators
+- Appointment management
+- Doctor availability and scheduling
+- JWT authentication
+- RESTful API architecture
+
+### 🚗 Sheggar Wheels
+
+A peer-to-peer car rental platform designed to connect car owners with people looking to rent vehicles.
+
+- React / Next.js
+- Supabase
+- PostgreSQL
+- Authentication and database security
+
+### ♻️ WasteFlow
+
+A web development project exploring digital solutions for waste management.
+
+### 💼 Personal Portfolio
+
+A personal portfolio showcasing my development journey, skills, and projects.
+
+---
+
+## 🎓 Education & Professional Development
+
+**Addis Ababa University**
+- BSc in Software Engineering
+
+**IBT College Canada**
+- QIYAS Advanced Digital Skills Training Program
+- Full-Stack Software Development & Quality Assurance
+- Frontend Development and Backend Development (CodeOps)
+
+**Additional Certifications & Training**
+- Cisco – Introduction to Networks
+- Cisco – Introduction to Cybersecurity
+- Build Your Resume with AI
+- Additional professional development training
+
+---
+
+## 🧪 Experience & Interests
+
+I've gained practical exposure to software quality assurance through internship assignments involving application testing and issue reporting.
+
+I'm interested in:
+
+- Backend Software Development
+- Full-Stack Web Development
+- API Design and Integration
+- Software Testing & Quality Assurance
+- Cybersecurity
+- Building practical technology solutions
 
 ---
 
 ## 🎯 My Goal
 
-My current goal is to become a **strong software developer with a focus on backend development**, while continuing to improve my problem-solving and software engineering skills.
+My goal is to become a strong software engineer with a solid foundation in backend development, software architecture, and problem-solving.
 
-I'm particularly interested in building applications that are **practical, reliable, and useful**.
+I want to build applications that are not just functional, but also reliable, maintainable, secure, and genuinely useful.
 
----
+I believe in learning by doing:
 
-## 📚 My Learning Journey
-
-I'm currently working through a structured software development program where I'm learning not only how to write code, but also how to think about software design.
-
-My approach is simple:
-
-**Learn → Practice → Build → Make mistakes → Understand → Improve**
-
-I believe that every project, even a small one, is an opportunity to understand something better.
+**Learn → Practice → Build → Break → Understand → Improve**
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in:
+I'm always open to learning opportunities, collaboration, and connecting with fellow developers.
 
-* 💻 Software development
-* 🤝 Collaboration
-* 🌱 Learning from other developers
-* 🚀 Building projects
-* 💡 Discussing technology and ideas
+* 💼 LinkedIn: [https://www.linkedin.com/in/hani-t-semayat/]
+* 🌐 Portfolio: [https://portfolio-react-seven-ruby.vercel.app/]
+* 📧 Email: [hani.t.semayat@gmail.com]
+
+---
 
 ## 📊 GitHub Dashboard
 
@@ -113,7 +198,6 @@ I'm always interested in:
     alt="Top Languages"
   />
 </p>
-
 
 ## 🐍 Contribution Snake
 
@@ -134,18 +218,14 @@ I'm always interested in:
   </picture>
 </p>
 
-### 📫 Connect with me
-
-* 💼 LinkedIn: [https://www.linkedin.com/in/hani-t-semayat/]
-* 🌐 Portfolio: [https://portfolio-react-seven-ruby.vercel.app/]
-* 📧 Email: [hani.t.semayat@gmail.com]
-  
 ---
 
-### ⚡ Fun Fact
+### ⚡ A Little About My Journey
 
-I'm currently turning the things I learn in class into small projects — because **writing code is where the real learning begins.**
+From writing my first Python programs to building full-stack applications and exploring backend engineering, every project has taught me something new.
 
----
+I'm still learning, still experimenting, and still building.
 
-⭐️ **Thanks for visiting my profile!**
+**The journey continues. 🚀**
+
+⭐️ Thanks for visiting my profile!
